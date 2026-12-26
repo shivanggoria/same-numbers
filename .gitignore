@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+articles/
+report.html
+*.egg-info/
+dist/
+build/

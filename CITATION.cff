@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+title: "same-numbers"
+type: software
+version: 0.1.0
+date-released: 2026-12-26
+license: MIT
+authors:
+  - family-names: Goria
+    given-names: Shivang
+url: "https://shivanggoria.vercel.app/same-numbers/"
+repository-code: "https://github.com/shivanggoria/same-numbers"
+abstract: "Compares the tables in many scientific papers, shows the pairs that print the same numbers, and estimates whether chance explains it."
+keywords: [duplicate tables, research integrity, metascience, PubMed Central]

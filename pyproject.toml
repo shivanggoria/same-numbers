@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "same-numbers"
+version = "0.1.0"
+description = "Find tables in different papers that print the same numbers, and estimate whether chance explains it."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Shivang Goria" }]
+keywords = ["research integrity", "duplicate detection", "tables", "metascience", "PubMed Central"]
+
+[project.urls]
+Article = "https://shivanggoria.vercel.app/same-numbers/"
+Source = "https://github.com/shivanggoria/same-numbers"
+
+[project.scripts]
+samenumbers = "samenumbers.cli:main"
+
+[tool.setuptools]
+packages = ["samenumbers"]
+
+[tool.setuptools.package-data]
+samenumbers = ["background.json", "demo/*.csv"]
