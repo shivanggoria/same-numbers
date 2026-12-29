@@ -88,4 +88,6 @@ python3 -m unittest discover -s tests
 
 Shivang Goria. Assisted by AI. MIT licence.
 
+More projects: [shivanggoria.vercel.app](https://shivanggoria.vercel.app/)
+
 The articles come from the PubMed Central article datasets of the U.S. National Library of Medicine, which hasn't endorsed this work. No article text or table is included here, only totals.
